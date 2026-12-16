@@ -93,6 +93,10 @@ export default defineConfig({
                             text: 'Cara aktivasi sumber dana banpem menulis',
                             link: '/guide/satdik/20260915-000000-cara-aktivasi-sumber-dana-banpem-menulis',
                         },
+                        {
+                            text: 'Tolak Rampung Pesanan',
+                            link: '/guide/satdik/20261216-153815-tolak-rampung',
+                        },
                     ],
                 },
                 {
