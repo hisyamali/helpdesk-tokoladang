@@ -11,7 +11,7 @@ date: 2026-12-18
 ### 1. Login ke SIPLah Toko Ladang
 - Buka aplikasi Google Chrome, ketikkan kata kunci SIPLah Toko Ladang pada kolom pencarian Google.
 - Pilih dan buka situs resmi **SIPLah Toko Ladang.**
-![membuat pesanan](/images/membuat-pesanan/1.png)
+![membuat pesanan](/images/membuat-pesanan/26.png)
 
 ### 2. Login Menggunakan Akun Sekolah
 - Pada halaman utama (dashboard) SIPLah Toko Ladang, klik menu **Masuk.**
@@ -36,7 +36,7 @@ date: 2026-12-18
 ![membuat pesanan](/images/membuat-pesanan/8.png)
 
 ### 4. Melanjutkan Proses Pemesanan
-- Pada halaman dashboard sekolah, klik ikon keranjang atau pilih menu **Daftar Pesanan.**
+- Pada halaman dashboard sekolah, klik **ikon keranjang.**
 ![membuat pesanan](/images/membuat-pesanan/9.png)
 - Periksa kembali barang-barang yang terdapat di dalam keranjang dan pastikan semuanya sudah sesuai dengan kebutuhan pesanan.
 - Klik tombol **Lanjutkan ke Halaman Checkout.**
